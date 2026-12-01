@@ -165,7 +165,9 @@
     "touchAction",
     "twist"
   ]);
-  let has = (a, b) => !hasOwnPropertySet.has(b) && b in a;
-  Object.prototype.hasOwnProperty = function (a) { return has(this, a) }
-  Object.prototype.hasOwnProperty.call = has;
+  Object.prototype.hasOwnProperty = function (a) {
+    return !hasOwnPropertySet.has(a) && a in this;
+  }
+  Object.prototype.hasOwnProperty.call = () =>
+    !hasOwnPropertySet.has(b) && b in a;
 }
