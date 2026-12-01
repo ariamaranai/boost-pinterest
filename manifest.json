@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "boost-pinterest",
   "version": "0",
-  "description": "boost pinterest.com",
+  "description": "Boost pinterest.com",
   "icons": {
     "128": "128.png"
   },
