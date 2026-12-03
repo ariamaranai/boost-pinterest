@@ -56,7 +56,16 @@
     "WebkitMaskImage",
     "WebkitTransform",
     "WebkitUserSelect",
+    "active_U",
+    "activeText_C",
     "accessibilityID",
+    "accessibilityOutlineBorder_x",
+    "accessibilityOutlineBorderDefault_x",
+    "accessibilityOutlineBorderInverse_x",
+    "accessibilityOutlineDarkBackground_x",
+    "accessibilityOutlineDarkBackgroundOffset_x",
+    "accessibilityOutlineLightBackground_x",
+    "accessibilityOutlineLightBackgroundOffset_x",
     "alt",
     "altKey",
     "animation",
@@ -168,6 +177,6 @@
   Object.prototype.hasOwnProperty = function (a) {
     return !hasOwnPropertySet.has(a) && a in this;
   }
-  Object.prototype.hasOwnProperty.call = () =>
+  Object.prototype.hasOwnProperty.call = (a, b) =>
     !hasOwnPropertySet.has(b) && b in a;
 }
